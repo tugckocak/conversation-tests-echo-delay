@@ -1,0 +1,28 @@
+column,sheet,description
+dataset,both,A_echo_netdelay = talker echo + network delay study; B_echo = talker echo only study
+session,both,"Pseudonymous session code; one session = one pair of participants, 13 calls"
+participant,ratings,Pseudonymous participant code (each person took part in one session)
+client,ratings,Side of the call (a or b) the participant used
+call_no,both,Order of the call within the session; call 1 is always the reference condition
+echo_delay_ms,both,Delay of the talker echo (ms)
+TELR_dB,both,Talker echo loudness rating (dB); 65 dB = reference without audible echo
+network_delay_ms,both,"One-way network transmission delay (ms); dataset A only, 0 in dataset B"
+age,ratings,Age of the participant
+gender,ratings,Self-reported gender
+speaking-MOS/IOS/DOS,ratings,Ratings after the speaking-only (reading) phase 
+LIS-MOS/NOI/DIS/COL/LOUD,ratings,Ratings after the listening-only phase
+<MOS/IOS/DOS/INT/NOI/DIS/COL/LOUD>_ecs,ratings,"Ratings after each conversation (SCT): overall quality, impact of one's own voice on speaking, degradation of one's own voice, interactivity, noisiness, discontinuity, coloration, loudness transformed to the 1-5 MOS scale (extended continuous scale mapping)"
+participant_a / participant_b,conversations,Participant codes on side a and side b of the call
+len,conversations,Analysed conversation length (s)
+"ms, sa, sb, dt",conversations,"Ration of conversation in state mutual silence, single talk a, single talk b, double talk  (probability)"
+sar,conversations,Speaker alternation rate (per minute)
+ir,conversations,Interruption rate (per minute) 
+"pra, prb",conversations,Pause rate of talker a / b (number of pauses per minute)
+"dtra, dtrb",conversations,Double-talk rate of talker a / b (double talk/per minute)
+gaps,conversations,Mean time of pauses between speaker changes (seconds)
+overlaps,conversations,Mean overlaps of utterances during speaker changes (seconds)
+pauses,conversations,Mean time of pauses between speaker continuations  (seconds)
+"st_ms, st_sa, st_sb, st_dt",conversations,Time conversation sojourns in each state (seconds)
+"tt_a, tt_b",conversations,Mean turn length of talker a / b (s)
+"tc_a, tc_b",conversations,Number of turns of talker a / b
+temp,conversations,Conversational temperature (degrees)
